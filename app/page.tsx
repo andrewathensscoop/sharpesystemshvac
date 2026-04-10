@@ -8,7 +8,7 @@ const BRAND = "Sharpe Systems";
 
 export const metadata: Metadata = {
   title: `${BRAND} — Website Design & Marketing Systems For HVAC Companies`,
-  description: `Stop losing service calls to competitors who show up first on Google. Simple marketing systems built specifically for HVAC companies at $297/mo.`,
+  description: `Cut the bullsh*t. Marketing isn't rocket science. Simple systems for HVAC companies at $297/mo. No contracts.`,
 };
 
 const builtFor = [
@@ -27,52 +27,52 @@ const builtFor = [
 const features = [
   {
     name: "Functional Website",
-    tagline: "Get a website that turns homeowners searching \"AC repair near me\" into booked service calls on your phone.",
+    tagline: "Get a website that instantly turns leads into text conversations that go DIRECTLY to your phone.",
     mockup: "/agency/screenshots/athens-plumbing-site.png",
     benefits: [
-      { h: "Show Up When Their AC Dies", p: "When it's 95 degrees and a homeowner's AC goes out, they Google \"HVAC repair near me.\" If you're not showing up, that's a $3,000+ job going to your competitor." },
-      { h: "Your Reviews Front And Center", p: "Homeowners check reviews before calling an HVAC company. Every time. Your website should show off your 5-star work, not hide it." },
-      { h: "Built For Phones", p: "A homeowner with a broken AC isn't sitting at a desktop. They're on their phone, sweating. Your site needs to load fast and make it dead simple to call you." },
+      { h: "Actually Get Found Online", p: "If a customer googles your business and can't find you, that might be awkward... Don't worry, we won't let that happen." },
+      { h: "Showcase Your Best Reviews", p: "We all have one or two bad reviews... That doesn't mean your customers need to see them." },
+      { h: "Mobile Friendly", p: "87% of people visit websites on their phone. We'll make sure your business looks extra sexy on mobile." },
     ],
   },
   {
     name: "5-Star Magic Review Funnel",
-    tagline: "Every HVAC job you finish is a 5-star review waiting to happen. We make sure it actually gets posted.",
+    tagline: "\"Sure I'll leave you a review\", but the truth is people forget. We'll 'gently' remind them for a few weeks until they remember.",
     mockup: "/agency/screenshots/review-funnel.png",
     benefits: [
-      { h: "5-Star Reviews On Autopilot", p: "After every install or repair, we automatically send your customer a review link. Happy customers go straight to Google. Unhappy ones come to you privately first." },
-      { h: "Stack Reviews Faster Than Your Competition", p: "The HVAC company with the most 5-star reviews gets the most calls. It's that simple. We help you get there faster." },
-      { h: "One Tap To Send", p: "Finish a job, tap one button, review request goes out. Your techs don't need to awkwardly ask homeowners for reviews anymore." },
+      { h: "5-Star Reviews Only", p: "You can't make everyone happy, but our magic funnel sure can. Five stars, every time." },
+      { h: "Automatic Follow-Up Reminders", p: "\"Sure I'll leave you a review\", but the truth is people forget. We'll 'gently' remind them for a few weeks until they remember." },
+      { h: "Ask For Reviews In One Click", p: "As promised, we keep it simple. If you're confused, we're fired and extremely embarrassed." },
     ],
   },
   {
     name: "Missed Call Text Back",
-    tagline: "A homeowner whose AC just died isn't leaving a voicemail. They're calling the next company. Unless you text back in 5 seconds.",
+    tagline: "Everyone misses calls, but not everyone texts back. Be the one who does. Outshine your competition.",
     mockup: "/agency/screenshots/missed-call-textback.png",
     benefits: [
-      { h: "Never Lose A Service Call Again", p: "Your tech is on a roof, you're driving between jobs. When you miss a call, we instantly text back: \"Hey, sorry we missed you. How can we help?\" That lead is now a conversation, not a lost customer." },
-      { h: "Your Competition Isn't Doing This", p: "Call 5 HVAC companies in your area right now. See how many text you back. This alone puts you ahead of 90% of the market." },
-      { h: "Works After Hours Too", p: "AC dies at 9pm on a Saturday? They still get a text. They feel taken care of. You book the job Monday morning." },
+      { h: "No More Lost Leads", p: "On a job site and can't answer the phone? No problem, we'll fire off a text and start the conversation for you." },
+      { h: "Show Customers You Care", p: "Your ex didn't like it when you missed their calls — neither do your customers. At least send a text so they know you care." },
+      { h: "Be available 24/7", p: "Missed a call after hours? No worries, we'll make sure everyone feels loved even while you're getting your beauty sleep." },
     ],
   },
   {
     name: "One-Click Marketing Campaigns",
-    tagline: "That customer whose furnace you installed last year? They forgot about you. Let's remind them before winter hits.",
+    tagline: "You know it, and we know it... Referrals and repeat customers are the best. Let's get you both!",
     mockup: "/agency/screenshots/marketing-campaign.png",
     benefits: [
-      { h: "Seasonal Campaigns Ready To Go", p: "\"Schedule your fall furnace tune-up\" or \"Beat the summer heat — AC check for $99.\" Pre-built, pre-written. You just hit send." },
-      { h: "Referral Campaigns That Work", p: "Your customers love you. We make it easy for them to send their neighbors your way with a discount or a link. No awkward conversations." },
-      { h: "Reactivate Old Customers", p: "That customer from 2 years ago who loved your work? Quick text with a maintenance special brings them right back. One click." },
+      { h: "Done For You", p: "Again... let's keep it simple. Activate our pre-built marketing campaigns with just one click." },
+      { h: "Referral Campaigns", p: "We know it and you know it... You do good work, and your customers love you. Let's remind them to tell their friends." },
+      { h: "Marketing Campaigns At Your Fingertips", p: "Just click a button and we'll take care of the rest. No need to hire a marketing team." },
     ],
   },
   {
     name: "On-Site SEO",
-    tagline: "When someone Googles \"HVAC repair near me\" or \"best AC company,\" you should be the one that pops up.",
+    tagline: "\"Rank number one on Google in a week!\" Just kidding, SEO takes time...",
     mockup: "/agency/screenshots/google-maps-results.png",
     benefits: [
-      { h: "Get Found In The Google Map Pack", p: "That top section of Google with the map and three HVAC companies? That's where the money is. We optimize your site and your Google Business Profile to get you there." },
-      { h: "Stop Paying For Garbage Leads", p: "Organic leads from Google are homeowners actively searching for HVAC help right now. Not tire kickers from some lead service who gave their number to 5 companies." },
-      { h: "It Compounds Over Time", p: "Every month your site is live and optimized, it gets stronger. Six months from now you're booking service calls you didn't pay for." },
+      { h: "Qualified Leads", p: "Sounds better than paying $50 for a lead that doesn't even pick up the phone, right?" },
+      { h: "Stop Paying For Unqualified Leads", p: "Like mom always said, quality over quantity. Do we agree with her on this?" },
+      { h: "Organic Acquisition System", p: "Create your own qualified leads instead of paying for tire kickers." },
     ],
   },
 ];
@@ -88,20 +88,20 @@ const pricingFeatures = [
 
 const faqs = [
   {
-    q: "When am I going to start booking more service calls?",
-    a: `That depends on your market, your reputation, and how much you actually use the system. If you think paying us $297/month and then never logging in is going to fill your schedule, we're probably not the right fit. We build the systems. You still have to show up and do great HVAC work.\n\nBut here's a good way to think about it:\n\n1. Do you believe missing a call from a homeowner whose AC just died costs you $3,000+?\n\n2. Do you believe having more 5-star Google reviews than your competitors would get you more calls?\n\n3. Do you believe a professional website that actually works would help you close more leads?\n\n4. Do you believe texting back a missed call in 5 seconds would win you jobs over the company that doesn't?\n\n5. Do you believe sending your past customers a maintenance reminder before each season would bring them back?\n\n6. Do you believe showing up first when someone Googles "HVAC near me" would grow your business?\n\nIf you said yes to any of those, that's exactly what this system does.`,
+    q: "When am I going to start seeing results?",
+    a: `This will completely depend on what else you're doing for advertising, how long you've been in business, the quality of your work, and of course that you commit to using our system. If you think you're going to close your eyes and pay us $297/month to solve all your problems, we're probably not the right fit for you. We cannot stress this enough... you have to be doing multiple forms of advertising. ${BRAND} is meant to provide you a simple, yet extremely effective foundational marketing system to help grow and expand your business. We're here to build your online business foundation, not perform miracles.\n\n"Explain how you help me grow my business"\n\nSure...\n\n1. Do you believe having more 5 star reviews will attract more customers?\n\n2. Do you believe that being able to be found online and having a professional website that actually works will help you convert more leads into paying customers?\n\n3. Do you believe that instantly following up with incoming leads will make you look more professional, therefore leading to more business?\n\n4. Do you believe making sure you're making the most of every customer you work with by putting them into automated re-marketing campaigns will make them more likely to work with you again?\n\n5. Do you believe offering discounts for friends of your past customers will increase the number of referrals you get?\n\n6. Do you believe using automation and AI could free you from repeating the same basic tasks in your business, therefore giving you more time for other things?\n\n7. Do you believe having these systems in place is important to grow your business?\n\nIf you believe any of those things can grow your business, that's exactly what we can help you with.`,
   },
   {
-    q: "Why is your pricing so low compared to other marketing agencies?",
-    a: "Because we want to keep you for 10+ years. Most agencies charge HVAC companies $2,000-$5,000/mo and lock them into contracts. We charge a price that makes sense — one extra service call per month more than pays for this. We bet on you staying for years instead of months.",
+    q: "Why is your pricing so cheap?",
+    a: "Our only interest is keeping you for 10+ years. We believe the best way to do that is to be priced affordably. We believe if we don't overcharge and provide you with excellent service, you'll never have a reason to leave.",
   },
   {
-    q: `What happens if I cancel?`,
-    a: `We'll be sad to see you go. You lose access to your website, review funnel, missed call text back, and marketing campaigns. There's no cancellation fee. If it's not booking you more jobs, it's not booking you more jobs.`,
+    q: `What happens if I decide to cancel my membership with ${BRAND}?`,
+    a: "We'll be extremely sad to see you go, but after a good cry we'll bounce back. However, you will lose access to all the features we set up for you.",
   },
   {
-    q: "I already get most of my business from word of mouth. Why do I need this?",
-    a: "Word of mouth is great for HVAC. But think about what happens after a neighbor recommends you. They Google your company name. If your website looks like it was built in 2012, or you don't have one at all, that referral is now second-guessing the recommendation. A good website doesn't replace word of mouth — it closes the leads word of mouth sends you. Plus, one extra install from your website pays for an entire year of this.",
+    q: "Why should I spend on a website when word of mouth is already pulling in business?",
+    a: "We might be a bit biased, but here's the deal: if each of your customers brings in about $500 a year, getting just 2-4 new customers from your website will pay off. We know you'll see great value from your site. It will help you attract new customers, make it easier for existing customers to refer you, allow you to run ads if you want, and attract bigger clients who value professionalism.",
   },
 ];
 
@@ -128,7 +128,6 @@ export default function HVACLandingPage() {
     <div className="bg-agency-bg text-agency-text">
       <AgencyNavbar />
 
-      {/* Spacer for fixed nav */}
       <div className="h-16" />
 
       {/* ── 1. HERO ── */}
@@ -143,7 +142,7 @@ export default function HVACLandingPage() {
                 Website Design &amp; Marketing Systems For HVAC Companies.
               </h1>
               <p className="text-agency-muted text-lg md:text-xl leading-relaxed mb-10 max-w-xl">
-                Stop losing service calls to the competitor who shows up first on Google. We build simple systems that get your phone ringing — so you can focus on the work, not the marketing.
+                Cut the bullsh*t. Marketing isn&apos;t rocket science. No agency... (including ours) has the miracle solution to all your problems. We&apos;ll give you the tools to win but you need to commit to using them!
               </p>
               <a
                 href="#schedule"
@@ -151,6 +150,27 @@ export default function HVACLandingPage() {
               >
                 Book A Call →
               </a>
+              <p className="text-[11px] font-sans font-bold uppercase tracking-[0.2em] text-agency-muted mt-12 mb-4">
+                Trusted by
+              </p>
+              <div className="flex items-center gap-10 md:gap-14 flex-wrap">
+                {[
+                  { src: "/logos/logo-1.png", alt: "Burney Wealth Management", invert: true },
+                  { src: "/logos/sushi-one.png", alt: "Sushi One" },
+                  { src: "/logos/bobalicious-cafe.png", alt: "SSG", invert: true },
+                  { src: "/logos/ups.png", alt: "UPS" },
+                  { src: "/logos/body-temple-spa.png", alt: "The Body Temple Spa" },
+                ].map((logo) => (
+                  <Image
+                    key={logo.alt}
+                    src={logo.src}
+                    alt={logo.alt}
+                    width={100}
+                    height={36}
+                    className={`object-contain h-12 w-auto grayscale opacity-40${logo.invert ? " invert" : ""}`}
+                  />
+                ))}
+              </div>
             </div>
             <div className="hidden lg:flex justify-center lg:justify-end">
               <PhoneMockup type="/agency/screenshots/athens-plumbing-site.png" />
@@ -161,12 +181,12 @@ export default function HVACLandingPage() {
 
       <div className="h-1.5 bg-agency-accent" />
 
-      {/* ── 2. HVAC SERVICES WE HELP WITH ── */}
+      {/* ── 2. BUSINESSES WE SERVE ── */}
       <section className="bg-agency-text py-24 md:py-32">
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-16">
           <div className="text-center mb-14">
             <h2 className={`${h} text-4xl md:text-5xl lg:text-6xl text-white`}>
-              Built for every type of HVAC company.
+              Serving all these businesses and more...
             </h2>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
@@ -204,10 +224,10 @@ export default function HVACLandingPage() {
               Features
             </p>
             <h2 className={`${h} text-4xl md:text-6xl lg:text-7xl leading-[1.05] text-agency-text mb-5`}>
-              Simple systems that book more service calls.
+              Simple systems that actually work.
             </h2>
             <p className="text-agency-muted text-lg md:text-xl leading-relaxed">
-              You don&apos;t need a marketing degree. You need a phone that rings and a schedule that&apos;s full.
+              No degrees required, just a hard hat.
             </p>
           </div>
 
@@ -260,7 +280,7 @@ export default function HVACLandingPage() {
             Pricing
           </p>
           <h2 className={`${h} text-4xl md:text-6xl lg:text-7xl text-white leading-[1.05] mb-4`}>
-            One extra service call pays for this.
+            Everything you need.
           </h2>
           <p className="text-white/50 text-lg md:text-xl mb-14">
             One plan. No contracts. Cancel anytime.
@@ -316,17 +336,17 @@ export default function HVACLandingPage() {
               {
                 n: "1",
                 t: "Demo Call (15 mins)",
-                p: "It's actually a sales call, we just didn't want to scare you. We'll show you the system live, show you what it looks like for an HVAC company, and answer every question.",
+                p: "It's actually a sales call, we just didn't want to scare you. But seriously... we'll answer all your questions, show you any features you have questions about, and show you the system live.",
               },
               {
                 n: "2",
                 t: "We build your system (7–10 days)",
-                p: "Fill out a quick form with your company details, services, and service area. We build your website, review funnel, missed call text back, and marketing campaigns.",
+                p: "Fill out a basic onboarding form with your business details. After we have the correct information, we'll get to work on building your new website & marketing system.",
               },
               {
                 n: "3",
                 t: "Launch Call (25 mins)",
-                p: "We walk you through everything and show you the two buttons you'll actually press. Your techs don't need to learn anything. That's the whole point.",
+                p: "We'll walk you through your new website & marketing system, answer any questions you have, and show you how \"everything\" works... And by everything, we're really just talking about pressing two buttons.",
               },
             ].map((step) => (
               <div key={step.n} className="text-center px-4">
@@ -390,7 +410,7 @@ export default function HVACLandingPage() {
             Want to schedule a time to talk?
           </h2>
           <p className="text-white/80 text-lg md:text-xl mb-10">
-            See exactly how we help HVAC companies book more service calls, get more reviews, and grow.
+            See everything we do to help you grow your business so you can implement it yourself or let us do it for you.
           </p>
           <a
             href="#schedule"
@@ -429,7 +449,7 @@ export default function HVACLandingPage() {
             <div className="lg:col-span-5">
               <p className={`${h} text-3xl text-white mb-3`}>{BRAND}</p>
               <p className="text-white/50 text-sm leading-relaxed max-w-xs mb-6">
-                Simple marketing systems built specifically for HVAC companies. More calls, more reviews, more repeat business.
+                Simple marketing systems that help HVAC companies get more customers, more reviews, and more repeat business.
               </p>
               <a
                 href="#schedule"
