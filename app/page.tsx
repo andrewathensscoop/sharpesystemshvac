@@ -12,16 +12,16 @@ export const metadata: Metadata = {
 };
 
 const builtFor = [
-  { label: "AC Repair", img: "/agency/trades/hvac.jpg" },
-  { label: "Heating & Furnace", img: "/agency/trades/hvac.jpg" },
-  { label: "Commercial HVAC", img: "/agency/trades/hvac.jpg" },
-  { label: "Duct Cleaning", img: "/agency/trades/hvac.jpg" },
-  { label: "Heat Pump Install", img: "/agency/trades/hvac.jpg" },
-  { label: "Thermostat Install", img: "/agency/trades/hvac.jpg" },
-  { label: "Indoor Air Quality", img: "/agency/trades/hvac.jpg" },
-  { label: "Preventive Maintenance", img: "/agency/trades/hvac.jpg" },
-  { label: "Emergency Repair", img: "/agency/trades/hvac.jpg" },
-  { label: "New Construction", img: "/agency/trades/hvac.jpg" },
+  { label: "AC Repair", img: "/agency/trades/ac-repair.jpg" },
+  { label: "Heating & Furnace", img: "/agency/trades/heating-furnace.jpg" },
+  { label: "Commercial HVAC", img: "/agency/trades/commercial-hvac.jpg" },
+  { label: "Duct Cleaning", img: "/agency/trades/duct-cleaning.jpg" },
+  { label: "Heat Pump Install", img: "/agency/trades/heat-pump.jpg" },
+  { label: "Thermostat Install", img: "/agency/trades/thermostat.jpg" },
+  { label: "Indoor Air Quality", img: "/agency/trades/air-quality.jpg" },
+  { label: "Preventive Maintenance", img: "/agency/trades/maintenance.jpg" },
+  { label: "Emergency Repair", img: "/agency/trades/emergency-repair.jpg" },
+  { label: "New Construction", img: "/agency/trades/new-construction.jpg" },
 ];
 
 const features = [
@@ -173,11 +173,21 @@ export default function HVACLandingPage() {
             {builtFor.map((b) => (
               <div
                 key={b.label}
-                className="bg-white/5 border border-white/10 px-4 py-6 text-center rounded-lg hover:border-agency-accent hover:bg-agency-accent/10 transition-colors"
+                className="relative h-32 overflow-hidden group rounded-lg border border-white/10 hover:border-agency-accent transition-colors"
               >
-                <span className="font-sans font-bold text-sm text-white">
-                  {b.label}
-                </span>
+                <Image
+                  src={b.img}
+                  alt={b.label}
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-300 brightness-110"
+                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/50 to-black/30 group-hover:from-black/70 group-hover:via-black/40 group-hover:to-black/20 transition-colors" />
+                <div className="absolute inset-0 flex items-end justify-center pb-4">
+                  <span className="font-sans font-bold text-[13px] text-white text-center px-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+                    {b.label}
+                  </span>
+                </div>
               </div>
             ))}
           </div>
